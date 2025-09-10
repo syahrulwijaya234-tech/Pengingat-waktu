@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Pengingat Sederhana</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+            padding: 20px;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #0056b3;
+            text-align: center;
+        }
+        .menu, .form, .list {
+            margin-bottom: 25px;
+        }
+        .menu button, .form button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+        }
+        .menu button:hover, .form button:hover {
+            background-color: #0056b3;
+        }
+        .form input[type="text"], .form input[type="datetime-local"] {
+            width: calc(100% - 22px);
+            padding: 10px;
+            margin-bottom: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            background: #e9ecef;
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            border-left: 5px solid #007bff;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Aplikasi Pengingat Sederhana</h1>
+
+    <div class="menu">
+        <h2>Menu Utama</h2>
+        <button id="btn-tambah">1. Tambah Pengingat Baru</button>
+        <button id="btn-lihat">2. Lihat Semua Pengingat</button>
+        <button id="btn-selesai">3. Tandai Pengingat Selesai</button>
+        <button id="btn-keluar">4. Keluar</button>
+    </div>
+
+    <div class="form">
+        <h2>Tambah Pengingat</h2>
+        <input type="text" placeholder="Masukkan judul pengingat">
+        <input type="datetime-local">
+        <button>Tambah</button>
+    </div>
+
+    <div class="list">
+        <h2>Daftar Pengingat</h2>
+        <ul id="daftar-pengingat">
+            <li>
+                <strong>Judul:</strong> Belajar Python<br>
+                <strong>Waktu:</strong> 2024-10-27 10:00<br>
+                <strong>Status:</strong> ⏳ Belum Selesai
+            </li>
+            <li>
+                <strong>Judul:</strong> Rapat Tim<br>
+                <strong>Waktu:</strong> 2024-10-28 14:30<br>
+                <strong>Status:</strong> ⏳ Belum Selesai
+            </li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
